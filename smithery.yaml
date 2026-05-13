@@ -1,0 +1,50 @@
+# Smithery manifest — https://smithery.ai/docs
+# Describes the Toys Hub MCP server so smithery (and other registries that
+# read this file) can list it without us re-typing fields in their web UI.
+
+startCommand:
+  type: http
+  url: https://toyshub.al/mcp
+
+name: toyshub
+displayName: Toys Hub
+description: >
+  Browse the Toys Hub catalogue — the leading online toy store in Albania
+  and Kosovo. Search products by keyword or category, look up prices in
+  Albanian Lek (ALL), check stock, and fetch full product details. Bilingual
+  responses (Albanian / English). Read-only, no authentication required.
+
+homepage: https://toyshub.al
+license: MIT
+author: Toys Hub
+
+tags:
+  - shopping
+  - ecommerce
+  - retail
+  - toys
+  - albania
+  - kosovo
+  - catalog
+
+categories:
+  - Shopping
+  - E-commerce
+
+# What the agent can do once connected — kept terse and stable; the live
+# tools/list endpoint is the source of truth for parameter schemas.
+tools:
+  - name: search_products
+    description: Search the catalogue by keyword and optional category.
+  - name: get_product
+    description: Fetch full details for one product by slug.
+  - name: list_categories
+    description: List all product categories with product counts.
+  - name: get_store_info
+    description: Currency, delivery areas, payment methods, contact info.
+
+# No environment variables / config — the server is fully public and
+# stateless. This keeps the install button on smithery one-click.
+configSchema:
+  type: object
+  properties: {}
