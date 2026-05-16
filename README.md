@@ -1,5 +1,7 @@
 # Toys Hub MCP Server
 
+[![smithery badge](https://smithery.ai/badge/redilinxa/toyshub)](https://smithery.ai/servers/redilinxa/toyshub)
+
 Read-only [Model Context Protocol](https://modelcontextprotocol.io) server for the **Toys Hub** online toy catalogue (toyshub.al) — the leading online toy store in Albania and Kosovo.
 
 Lets AI clients like Claude Desktop, Cursor, Continue, Cline, Windsurf, and ChatGPT deep-research browse our live inventory, check prices in Albanian Lek (ALL), and look up product details in Albanian or English.
