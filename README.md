@@ -1,6 +1,7 @@
 # Toys Hub MCP Server
 
 [![smithery badge](https://smithery.ai/badge/redilinxa/toyshub)](https://smithery.ai/servers/redilinxa/toyshub)
+[![mcptry](https://mcptry.com/badge/al.toyshub/catalog)](https://mcptry.com/servers/al.toyshub/catalog)
 
 Read-only [Model Context Protocol](https://modelcontextprotocol.io) server for the **Toys Hub** online toy catalogue (toyshub.al) — the leading online toy store in Albania and Kosovo.
 
